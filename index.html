@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EmoFriend 💛</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+    <h2 class="app-title">EmoFriend 💛</h2>
+    <p class="subtitle">A companion for moments you feel alone.</p>
+
+    <button class="notify-btn" onclick="requestNotificationPermission()">
+        Enable Motivation Messages 🔔
+    </button>
+
+    <div class="chat-window" id="chatWindow"></div>
+
+    <div class="input-area">
+        <input type="text" id="userInput" placeholder="Type your feelings here..." />
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
